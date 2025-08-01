@@ -1,0 +1,10 @@
+pipeline {
+    agent { label "onec_builder" }
+    stages {
+        stage('prep base') {
+            steps {
+                sh 'vrunner compile --ibcmd --src=src/cf --out=build/1Cv8.cf'
+            }
+        }
+    }
+}
